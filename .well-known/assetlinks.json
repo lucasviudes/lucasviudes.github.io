@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.luvi.fit",
+      "sha256_cert_fingerprints": [
+        "82:05:8F:96:0F:CA:05:67:AB:BE:F5:D2:D7:AF:F0:B2:2D:B7:BC:53:68:0D:C4:6C:85:DD:5D:74:74:C2:B1:16",
+        "31:F4:33:B9:70:FE:98:8E:63:77:83:2B:F5:3A:8D:BB:BB:47:1D:CB:25:D1:6F:1C:28:3D:5B:6D:63:9C:01:53"
+      ]
+    }
+  }
+]
